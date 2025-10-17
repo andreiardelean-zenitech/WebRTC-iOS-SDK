@@ -51,6 +51,7 @@ public enum AntMediaClientMode: Int {
 }
 
 open class AntMediaClient: NSObject, AntMediaClientProtocol {
+    typealias WebSocket = Starscream.WebSocket
     
     internal static var isDebug: Bool = false
     internal static var isVerbose: Bool = false
